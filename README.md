@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+![Tensormorph](https://raw.githubusercontent.com/Tensormorph/.github/refs/heads/main/profile/tensormorph-text-animated.svg)
+
 **TensormorphAI/tensormorphai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
